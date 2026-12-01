@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="uiSkillsBg" x1="16" y1="112" x2="112" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6FBFF" />
+      <stop offset="48%" stop-color="#C5A4F8" />
+      <stop offset="100%" stop-color="#A2B9FC" />
+    </linearGradient>
+    <linearGradient id="uiSkillsAccent" x1="28" y1="30" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7947B1" />
+      <stop offset="100%" stop-color="#4878B1" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded badge with ~12.5% transparent safe margin on all sides -->
+  <rect x="16" y="16" width="96" height="96" rx="22" fill="url(#uiSkillsBg)" stroke="#FFFFFF" stroke-width="2.5" />
+  <!-- Top frosted navbar motif -->
+  <rect x="27" y="28" width="74" height="14" rx="5" fill="rgba(255,255,255,0.72)" stroke="#FFFFFF" stroke-width="1.5" />
+  <circle cx="35" cy="35" r="3" fill="url(#uiSkillsAccent)" />
+  <rect x="42" y="33" width="20" height="4" rx="2" fill="#4B3B6B" />
+  <rect x="81" y="31.5" width="14" height="7" rx="3" fill="#7947B1" />
+  <!-- 8:4 asymmetric frosted panels motif -->
+  <rect x="27" y="48" width="46" height="34" rx="6" fill="rgba(255,255,255,0.58)" stroke="#FFFFFF" stroke-width="1.5" />
+  <rect x="33" y="55" width="24" height="5" rx="2.5" fill="#33294D" />
+  <rect x="33" y="64" width="32" height="3.5" rx="1.75" fill="#635380" />
+  <rect x="33" y="71" width="18" height="5" rx="2.5" fill="#7947B1" />
+  <rect x="78" y="48" width="23" height="34" rx="6" fill="rgba(255,255,255,0.78)" stroke="#FFFFFF" stroke-width="1.5" />
+  <rect x="83" y="54" width="13" height="4" rx="2" fill="#7947B1" />
+  <rect x="83" y="62" width="13" height="3.5" rx="1.75" fill="#4B3B6B" />
+  <rect x="83" y="69" width="10" height="3.5" rx="1.75" fill="#635380" />
+  <!-- Bottom 3-column pastel gallery dots -->
+  <rect x="27" y="88" width="22" height="12" rx="4" fill="rgba(255,255,255,0.68)" stroke="#FFFFFF" stroke-width="1.25" />
+  <rect x="53" y="88" width="22" height="12" rx="4" fill="rgba(255,255,255,0.68)" stroke="#FFFFFF" stroke-width="1.25" />
+  <rect x="79" y="88" width="22" height="12" rx="4" fill="rgba(255,255,255,0.68)" stroke="#FFFFFF" stroke-width="1.25" />
+  <circle cx="33" cy="94" r="2.5" fill="#7947B1" />
+  <circle cx="59" cy="94" r="2.5" fill="#4878B1" />
+  <circle cx="85" cy="94" r="2.5" fill="#D95F89" />
+</svg>
