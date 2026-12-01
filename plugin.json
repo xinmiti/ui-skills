@@ -1,8 +1,8 @@
 {
   "name": "xinmiti-ui-skills",
   "displayName": "Xinmiti UI Design Skills",
-  "version": "0.1.0",
-  "description": "Curated collection of reverse-engineered Web UI design systems (visual tokens + spatial layout grammar) for AI coding agents.",
+  "version": "0.2.0",
+  "description": "Curated collection of reverse-engineered Web UI design systems (visual tokens + full-site multi-page layout grammar) for AI coding agents.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "xinmiti",
@@ -11,8 +11,8 @@
   "homepage": "https://github.com/xinmiti/ui-skills",
   "repository": "https://github.com/xinmiti/ui-skills",
   "suggestedPrompts": [
-    "请使用 namun-pastel-glass skill（包含皮相视觉参数与 8:4 + 3列空间骨相）构建或重构当前前端页面",
-    "帮我打开参考网址并按 namun-pastel-glass 的标准反推成一个新 UI Skill 存入 skills/ 目录",
+    "请使用 namun-pastel-glass skill（包含 v0.2.0 全站皮相参数、4 大页面骨相原型与全套组件配方）构建或重构当前前端页面",
+    "帮我打开参考网址并按 docs/REVERSE_WORKFLOW.md 的全站六步法反推成一个新 UI Skill 存入 skills/ 目录",
     "列出 xinmiti-ui-skills 中已收录的 UI 风格并推荐适合当前项目的一款"
   ]
 }
