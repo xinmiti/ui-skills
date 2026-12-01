@@ -1,6 +1,6 @@
 ---
 name: namun-pastel-glass
-description: Reverse-engineered from all 15 pages and full CSS of the Namun pastel glassmorphic editorial web design (45-degree iridescent light/dark backdrop, shadowless rgba(255,255,255,0.3)/blur(5px) frosted cards with crisp 1px #ffffff borders, Plus Jakarta Sans + Jost typography, #c5a4f8 lavender accents, and 4 full-site page archetypes: Home Variants, Long-Form Prose/Media Detail, Archive/Profile/7-Widget Sidebar, and Utility/Forms/Overlays). Use when styling airy modern web apps, multi-page editorial platforms, showcase hubs, or SaaS tools to share the exact visual and structural DNA of Namun.
+description: "Reverse-engineered from all 15 pages and full CSS of the Namun pastel glassmorphic editorial web design (45-degree iridescent light/dark backdrop, shadowless rgba(255,255,255,0.3)/blur(5px) frosted cards with crisp 1px #ffffff borders, Plus Jakarta Sans + Jost typography, #c5a4f8 lavender accents, and 4 full-site page archetypes: Home Variants, Long-Form Prose/Media Detail, Archive/Profile/7-Widget Sidebar, and Utility/Forms/Overlays). Use when styling airy modern web apps, multi-page editorial platforms, showcase hubs, or SaaS tools to share the exact visual and structural DNA of Namun."
 metadata:
   author: xinmiti
   version: "0.2.0"

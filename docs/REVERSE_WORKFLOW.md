@@ -25,11 +25,12 @@ skills/<kebab-case-name>/
 
 ### 强约束（防踩坑）
 1. **目录名与 `name` 完全一致**：`skills/foo-bar/SKILL.md` 头部的 `name:` 必须同样是 `foo-bar`，否则 `npx skills add xinmiti/ui-skills --skill foo-bar` 将无法精确匹配。
-2. **元数据完整性**：Frontmatter 的 `metadata` 推荐写入：
+2. **YAML 字符串安全加引号**：若 `description`（或其他标量字段）中包含 `#hex` 色值（空格后接 `#`）或 `: ` 冒号，**必须使用双引号 `description: "..."` 包裹**，否则 YAML 1.2 解析器与 `npx skills --list` 会将 ` #...` 误判为行内注释而从半截截断！
+3. **元数据完整性**：Frontmatter 的 `metadata` 推荐写入：
    ```yaml
    ---
    name: <kebab-case-name>
-   description: 一段面向 AI Agent 的英文或中英双语触发描述，精准点名视觉基因、排版特征与全站页面原型适用场景。
+   description: "一段面向 AI Agent 的英文或中英双语触发描述，精准点名视觉基因、排版特征与全站页面原型适用场景（含 #hex 或冒号时必须加双引号）。"
    metadata:
      author: xinmiti
      version: "0.2.0"
